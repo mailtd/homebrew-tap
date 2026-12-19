@@ -5,21 +5,21 @@
 class Mailtd < Formula
   desc "CLI for Mail.td — Developer Email Testing Platform & API"
   homepage "https://mail.td"
-  version "2.0.0"
+  version "2.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mailtd/mailtd-cli/releases/download/v2.0.0/mailtd_2.0.0_darwin_amd64.tar.gz"
-      sha256 "05cc009a43ba2ea1dbe5a55d969eed48ecb8bc1b41dd7aa0d6e7f1b542687841"
+      url "https://github.com/mailtd/mailtd-cli/releases/download/v2.1.0/mailtd_2.1.0_darwin_amd64.tar.gz"
+      sha256 "3182d10c3e60d62fda6e01430ca7017294399108b59bee3a3061c03208af8ff4"
 
       define_method(:install) do
         bin.install "mailtd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mailtd/mailtd-cli/releases/download/v2.0.0/mailtd_2.0.0_darwin_arm64.tar.gz"
-      sha256 "56016f950a7bae1ac61e00aaa57236b62655dac81c34b6508e4cdbb4c6f67815"
+      url "https://github.com/mailtd/mailtd-cli/releases/download/v2.1.0/mailtd_2.1.0_darwin_arm64.tar.gz"
+      sha256 "9188f641c0087b8b6074c5ba8522a164bca5eb0b178a3a1bbb8e563091e8c3b8"
 
       define_method(:install) do
         bin.install "mailtd"
@@ -29,15 +29,15 @@ class Mailtd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mailtd/mailtd-cli/releases/download/v2.0.0/mailtd_2.0.0_linux_amd64.tar.gz"
-      sha256 "537a2a9b197aae24103472ac0b12b6ba1b8d8903d5e3123c851e407ee35b0284"
+      url "https://github.com/mailtd/mailtd-cli/releases/download/v2.1.0/mailtd_2.1.0_linux_amd64.tar.gz"
+      sha256 "faa875a3ed43e008dd4861d00b9bce58af410500458dcc2b7bbfd6cc889b1a90"
       define_method(:install) do
         bin.install "mailtd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mailtd/mailtd-cli/releases/download/v2.0.0/mailtd_2.0.0_linux_arm64.tar.gz"
-      sha256 "0360ea3503abee910d2da51286cb552f983f75a186d56fcd9a90b38eea029738"
+      url "https://github.com/mailtd/mailtd-cli/releases/download/v2.1.0/mailtd_2.1.0_linux_arm64.tar.gz"
+      sha256 "8637ef0574311e214bb07d3dfc2932ed0551cee667c4ec4187fb97d5a7312c93"
       define_method(:install) do
         bin.install "mailtd"
       end
